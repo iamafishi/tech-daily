@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T03:09:27.491Z",
+  "generatedAt": "2026-12-07T03:18:52.412Z",
   "timezoneOffsetMinutes": 480,
-  "buildMs": 9240,
+  "buildMs": 9056,
   "windowHours": 72,
   "site": {
     "title": "科技数码日报",
     "subtitle": "每日自动聚合中英科技数码圈资讯"
   },
   "totals": {
-    "items": 11916,
-    "days": 71,
+    "items": 12064,
+    "days": 72,
     "sources": 17,
     "sourcesOk": 17,
-    "freshItems": 573
+    "freshItems": 482
   },
   "categories": [
     {
@@ -128,8 +128,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 48,
-      "ms": 64,
+      "itemCount": 30,
+      "ms": 236,
       "httpStatus": 200,
       "error": null
     },
@@ -140,8 +140,8 @@
       "lang": "zh",
       "group": "cn",
       "ok": true,
-      "itemCount": 14,
-      "ms": 1711,
+      "itemCount": 13,
+      "ms": 2028,
       "httpStatus": 200,
       "error": null
     },
@@ -152,8 +152,8 @@
       "lang": "zh",
       "group": "cn",
       "ok": true,
-      "itemCount": 9,
-      "ms": 2116,
+      "itemCount": 6,
+      "ms": 1707,
       "httpStatus": 200,
       "error": null
     },
@@ -164,8 +164,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 80,
-      "ms": 61,
+      "itemCount": 36,
+      "ms": 229,
       "httpStatus": 200,
       "error": null
     },
@@ -176,8 +176,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 20,
-      "ms": 91,
+      "itemCount": 17,
+      "ms": 311,
       "httpStatus": 200,
       "error": null
     },
@@ -189,7 +189,7 @@
       "group": "cn",
       "ok": true,
       "itemCount": 150,
-      "ms": 5304,
+      "ms": 4658,
       "httpStatus": 200,
       "error": null
     },
@@ -201,7 +201,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 703,
+      "ms": 794,
       "httpStatus": 200,
       "error": null
     },
@@ -213,7 +213,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 941,
+      "ms": 774,
       "httpStatus": 200,
       "error": null
     },
@@ -225,7 +225,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 1509,
+      "ms": 499,
       "httpStatus": 200,
       "error": null
     },
@@ -236,8 +236,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 3,
-      "ms": 174,
+      "itemCount": 2,
+      "ms": 826,
       "httpStatus": 200,
       "error": null
     },
@@ -249,7 +249,7 @@
       "group": "cn",
       "ok": true,
       "itemCount": 60,
-      "ms": 657,
+      "ms": 560,
       "httpStatus": 200,
       "error": null
     },
@@ -261,7 +261,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 42,
+      "ms": 78,
       "httpStatus": 200,
       "error": null
     },
@@ -272,8 +272,8 @@
       "lang": "zh",
       "group": "cn",
       "ok": true,
-      "itemCount": 20,
-      "ms": 1659,
+      "itemCount": 19,
+      "ms": 1997,
       "httpStatus": 200,
       "error": null
     },
@@ -285,7 +285,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 690,
+      "ms": 781,
       "httpStatus": 200,
       "error": null
     },
@@ -297,7 +297,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 10,
-      "ms": 679,
+      "ms": 751,
       "httpStatus": 200,
       "error": null
     },
@@ -308,8 +308,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 49,
-      "ms": 47,
+      "itemCount": 29,
+      "ms": 95,
       "httpStatus": 200,
       "error": null
     },
@@ -321,12 +321,24 @@
       "group": "intl",
       "ok": true,
       "itemCount": 10,
-      "ms": 273,
+      "ms": 166,
       "httpStatus": 200,
       "error": null
     }
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "label": "12月7日 周一",
+      "itemCount": 148,
+      "aiSummary": true,
+      "topCategories": [
+        "other",
+        "phone",
+        "ai",
+        "chip"
+      ]
+    },
     {
       "date": "2026-12-06",
       "label": "12月6日 周日",
