@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T03:18:52.412Z",
+  "generatedAt": "2026-12-09T06:37:51.091Z",
   "timezoneOffsetMinutes": 480,
-  "buildMs": 9056,
+  "buildMs": 16736,
   "windowHours": 72,
   "site": {
     "title": "科技数码日报",
     "subtitle": "每日自动聚合中英科技数码圈资讯"
   },
   "totals": {
-    "items": 12064,
-    "days": 72,
+    "items": 12587,
+    "days": 74,
     "sources": 17,
     "sourcesOk": 17,
-    "freshItems": 482
+    "freshItems": 596
   },
   "categories": [
     {
@@ -128,8 +128,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 30,
-      "ms": 236,
+      "itemCount": 69,
+      "ms": 50,
       "httpStatus": 200,
       "error": null
     },
@@ -140,8 +140,8 @@
       "lang": "zh",
       "group": "cn",
       "ok": true,
-      "itemCount": 13,
-      "ms": 2028,
+      "itemCount": 20,
+      "ms": 1543,
       "httpStatus": 200,
       "error": null
     },
@@ -152,8 +152,8 @@
       "lang": "zh",
       "group": "cn",
       "ok": true,
-      "itemCount": 6,
-      "ms": 1707,
+      "itemCount": 10,
+      "ms": 1182,
       "httpStatus": 200,
       "error": null
     },
@@ -164,8 +164,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 36,
-      "ms": 229,
+      "itemCount": 80,
+      "ms": 42,
       "httpStatus": 200,
       "error": null
     },
@@ -176,8 +176,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 17,
-      "ms": 311,
+      "itemCount": 20,
+      "ms": 38,
       "httpStatus": 200,
       "error": null
     },
@@ -189,7 +189,7 @@
       "group": "cn",
       "ok": true,
       "itemCount": 150,
-      "ms": 4658,
+      "ms": 5278,
       "httpStatus": 200,
       "error": null
     },
@@ -201,7 +201,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 794,
+      "ms": 522,
       "httpStatus": 200,
       "error": null
     },
@@ -213,7 +213,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 774,
+      "ms": 814,
       "httpStatus": 200,
       "error": null
     },
@@ -225,7 +225,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 499,
+      "ms": 744,
       "httpStatus": 200,
       "error": null
     },
@@ -236,8 +236,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 2,
-      "ms": 826,
+      "itemCount": 1,
+      "ms": 124,
       "httpStatus": 200,
       "error": null
     },
@@ -249,7 +249,7 @@
       "group": "cn",
       "ok": true,
       "itemCount": 60,
-      "ms": 560,
+      "ms": 516,
       "httpStatus": 200,
       "error": null
     },
@@ -261,7 +261,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 78,
+      "ms": 61,
       "httpStatus": 200,
       "error": null
     },
@@ -272,8 +272,8 @@
       "lang": "zh",
       "group": "cn",
       "ok": true,
-      "itemCount": 19,
-      "ms": 1997,
+      "itemCount": 20,
+      "ms": 1685,
       "httpStatus": 200,
       "error": null
     },
@@ -285,7 +285,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 20,
-      "ms": 781,
+      "ms": 514,
       "httpStatus": 200,
       "error": null
     },
@@ -297,7 +297,7 @@
       "group": "intl",
       "ok": true,
       "itemCount": 10,
-      "ms": 751,
+      "ms": 502,
       "httpStatus": 200,
       "error": null
     },
@@ -308,8 +308,8 @@
       "lang": "en",
       "group": "intl",
       "ok": true,
-      "itemCount": 29,
-      "ms": 95,
+      "itemCount": 50,
+      "ms": 50,
       "httpStatus": 200,
       "error": null
     },
@@ -321,12 +321,36 @@
       "group": "intl",
       "ok": true,
       "itemCount": 10,
-      "ms": 166,
+      "ms": 333,
       "httpStatus": 200,
       "error": null
     }
   ],
   "days": [
+    {
+      "date": "2026-12-09",
+      "label": "12月9日 周三",
+      "itemCount": 254,
+      "aiSummary": true,
+      "topCategories": [
+        "other",
+        "ai",
+        "phone",
+        "pc"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "label": "12月8日 周二",
+      "itemCount": 269,
+      "aiSummary": true,
+      "topCategories": [
+        "other",
+        "phone",
+        "ai",
+        "science"
+      ]
+    },
     {
       "date": "2026-12-07",
       "label": "12月7日 周一",
